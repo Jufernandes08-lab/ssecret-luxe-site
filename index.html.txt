@@ -1,0 +1,78 @@
+
+!DOCTYPE html
+html lang=en
+head
+meta charset=UTF-8
+meta name=viewport content=width=device-width, initial-scale=1.0
+titleSecret Luxetitle
+link rel=stylesheet href=style.css
+link href=httpsfonts.googleapis.comcss2family=Playfair+Displaywght@600&family=Montserratwght@300;500&display=swap rel=stylesheet
+head
+body
+
+header
+div class=logoimg src=imageslogo.png alt=Secret Luxe Logodiv
+nav
+a href=#homeHomea
+a href=#collectionCollectiona
+a href=#aboutAbouta
+a href=#experienceExperiencea
+a href=#contactContacta
+nav
+header
+
+section id=home class=hero
+h1Secret Luxeh1
+pWhere Luxury Remains a Secretp
+a href=#collection class=btnExplore Collectiona
+section
+
+section id=about class=section
+h2About Secret Luxeh2
+pSecret Luxe represents elegance, exclusivity, and timeless craftsmanship. Our creations are reserved for those who value privacy and unparalleled luxury.p
+section
+
+section id=collection class=section
+h2Exclusive Collectionh2
+div class=grid
+div class=card
+img src=imagesproduct1.jpg alt=Luxury Watch
+h3Luxury Watchesh3
+pPrecision crafted timepieces for elite clients.p
+div
+div class=card
+img src=imagesproduct2.jpg alt=Signature Fragrance
+h3Signature Fragrancesh3
+pRare scents created in limited editions.p
+div
+div class=card
+img src=imagesproduct3.jpg alt=Private Experience
+h3Private Experiencesh3
+pExclusive journeys and VIP experiences.p
+div
+div
+section
+
+section id=experience class=luxury
+h2Experienceh2
+pOur clients receive invitations to private collections, exclusive events, and personalized luxury experiences worldwide.p
+section
+
+section id=contact class=section contact
+h2Contacth2
+form
+input type=text placeholder=Your Name required
+input type=email placeholder=Your Email required
+textarea rows=5 placeholder=Message requiredtextarea
+button type=submit class=btnSend Messagebutton
+form
+section
+
+footer
+p© 2026 Secret Luxe — All Rights Reservedp
+footer
+
+body
+html
+
+
